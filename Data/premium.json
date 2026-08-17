@@ -1,0 +1,880 @@
+[
+
+
+  {
+    "icon": "Icon_avatar_default_Hair",
+    "itemID": "211000000",
+    "description": "Default",
+    "description2": "Default",
+    "Rare": "WHITE",
+    "AbIconID": "211000000",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_default_Face",
+    "itemID": "208000000",
+    "description": "Default",
+    "description2": "Default",
+    "Rare": "WHITE",
+    "AbIconID": "208000000",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_cos_top_default",
+    "itemID": "203000000",
+    "description": "Default",
+    "description2": "Default",
+    "Rare": "WHITE",
+    "AbIconID": "203000000",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_cos_bottom_default",
+    "itemID": "204000000",
+    "description": "Default",
+    "description2": "Default",
+    "Rare": "WHITE",
+    "AbIconID": "204000000",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_cos_shoe_default",
+    "itemID": "205000000",
+    "description": "Default",
+    "description2": "Default",
+    "Rare": "WHITE",
+    "AbIconID": "205000000",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+  {
+    "icon": "Icon_avatar_cos_suit_default",
+    "itemID": "212000000",
+    "description": "Default",
+    "description2": "Default",
+    "Rare": "WHITE",
+    "AbIconID": "212000000",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  //s1 real male
+
+  {
+    "icon": "Icon_avatar_male_cos_hair_sakura_new",
+    "itemID": "211038115",
+    "description": "Elite Way of the Bushido (Head)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "211038115",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_male_cos_accessory_sakura_new",
+    "itemID": "211038114",
+    "description": "Elite Way of the Bushido (Mask)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "211038114",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_cos_top_sakura_new",
+    "itemID": "203038056",
+    "description": "Elite Way of the Bushido (Top)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "203038056",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_cos_bottom_sakura_new",
+    "itemID": "204038053",
+    "description": "Elite Way of the Bushido (Bottom)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "204038053",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_cos_shoe_sakura_new",
+    "itemID": "205038054",
+    "description": "Elite Way of the Bushido (Shoes)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "205038054",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+  //s1 real female
+  {
+    "icon": "Icon_avatar_female_cos_top_sakura_new",
+    "itemID": "203038057",
+    "description": "Elite Kitsune Robe",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "203038057",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+  {
+    "icon": "Icon_avatar_male_hair_cos_Hip-hop_black",
+    "itemID": "211000028",
+    "description": "The Streets (Head)",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "211000028",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_top_cos_Hip-hop_green",
+    "itemID": "203000182",
+    "description": "The Streets (Jacket)",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "203000182",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_bottom_cos_Hip-hop_red",
+    "itemID": "204000111",
+    "description": "The Streets (Pants)",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "204000111",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_male_shoe_cos_Hip-hop_black",
+    "itemID": "205000097",
+    "description": "The Streets (Shoes)",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "205000097",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+  //s2 real male
+
+  {
+    "icon": "Icon_avatar_male_cos_hair_hiphop_new",
+    "itemID": "211038118",
+    "description": "Elite Streets (Head)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "211038118",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_cos_top_hiphop_new",
+    "itemID": "203038058",
+    "description": "Elite Streets (Top)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "203038058",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_cos_bottom_hiphop_new",
+    "itemID": "204038055",
+    "description": "Elite Streets (Bottom)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "204038055",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_cos_shoe_hiphop_new",
+    "itemID": "205038056",
+    "description": "Elite Streets (Shoes)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "205038056",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  //// bunny 
+
+  {
+    "icon": "Icon_avatar_male_top_cos_easterrabbit",
+    "itemID": "203000406",
+    "description": "Bunny Warrior (Top)",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "203000406",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_bottom_cos_easterrabbit",
+    "itemID": "204000227",
+    "description": "Bunny Warrior (Bottom)",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "204000227",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_shoe_cos_easterrabbit",
+    "itemID": "205000190",
+    "description": "Bunny Warrior (Shoes)",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "205000190",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_male_accessory_cos_easterrabbit",
+    "itemID": "211000201",
+    "description": "Bunny Warrior (Mask)",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "211000201",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_top_cos_Hip-hop2",
+    "itemID": "203000210",
+    "description": "Breakdancer (Top)",
+    "description2": "NONE",
+    "Rare": "BLUE",
+    "AbIconID": "203000210",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_bottom_cos_Hip-hop2",
+    "itemID": "204000123",
+    "description": "Breakdancer (Bottom)",
+    "description2": "NONE",
+    "Rare": "BLUE",
+    "AbIconID": "204000123",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_male_shoe_cos_Hip-hop2",
+    "itemID": "205000105",
+    "description": "Breakdancer (Shoes)",
+    "description2": "NONE",
+    "Rare": "BLUE",
+    "AbIconID": "205000105",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+  {
+    "icon": "Icon_avatar_male_hair_cos_Hip-hop2",
+    "itemID": "211000032",
+    "description": "Breakdancer (Head)",
+    "description2": "NONE",
+    "Rare": "BLUE",
+    "AbIconID": "211000032",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  /// artic blue
+
+  {
+    "icon": "Icon_avatar_male_hair_cos_BJD",
+    "itemID": "211000167",
+    "description": "Arctic Blue (Head)",
+    "description2": "NONE",
+    "Rare": "ORANGE",
+    "AbIconID": "211000167",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+  {
+    "icon": "Icon_avatar_male_accessory_cos_BJD",
+    "itemID": "211000168",
+    "description": "Arctic Blue (Mask)",
+    "description2": "NONE",
+    "Rare": "ORANGE",
+    "AbIconID": "211000168",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_top_cos_BJD",
+    "itemID": "203000368",
+    "description": "Arctic Blue (Top)",
+    "description2": "NONE",
+    "Rare": "ORANGE",
+    "AbIconID": "203000368",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_bottom_cos_BJD",
+    "itemID": "204000208",
+    "description": "Arctic Blue (Bottom)",
+    "description2": "NONE",
+    "Rare": "ORANGE",
+    "AbIconID": "204000208",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_shoe_cos_BJD",
+    "itemID": "205000173",
+    "description": "Arctic Blue (Shoes)",
+    "description2": "NONE",
+    "Rare": "ORANGE",
+    "AbIconID": "205000173",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  ///joker red
+
+  {
+    "icon": "Icon_avatar_male_accessory_cos_joker_royal",
+    "itemID": "211000293",
+    "description": "Aristoclown (Mask)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "211000293",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_male_top_cos_joker_royal",
+    "itemID": "203000530",
+    "description": "Aristoclown (Top)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "203000530",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+  {
+    "icon": "Icon_avatar_male_bottom_cos_joker_royal",
+    "itemID": "204000312",
+    "description": "Aristoclown (Bottom)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "204000312",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_male_shoe_cos_joker_royal",
+    "itemID": "205000268",
+    "description": "Aristoclown (Shoes)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "205000268",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+
+  ////all criminal bundles
+
+
+  {
+    "icon": "Icon_avatar_cos_moneyheist",
+    "itemID": "203000348",
+    "description": "Top Criminal (Red)",
+    "description2": "NONE",
+    "Rare": "ORANGE",
+    "AbIconID": "203000348",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_cos_moneyheist_A",
+    "itemID": "203000349",
+    "description": "Top Criminal (Purple)",
+    "description2": "NONE",
+    "Rare": "ORANGE",
+    "AbIconID": "203000349",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_cos_moneyheist_B",
+    "itemID": "203000350",
+    "description": "Top Criminal (Blue)",
+    "description2": "NONE",
+    "Rare": "ORANGE",
+    "AbIconID": "203000350",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_cos_moneyheist_C",
+    "itemID": "203000351",
+    "description": "Top Criminal (Green)",
+    "description2": "NONE",
+    "Rare": "ORANGE",
+    "AbIconID": "203000351",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_cos_moneyheist_D",
+    "itemID": "203000352",
+    "description": "Top Criminal (Yellow)",
+    "description2": "NONE",
+    "Rare": "ORANGE",
+    "AbIconID": "203000352",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+  {
+    "icon": "Icon_avatar_cos_top_jumpsuit2022",
+    "itemID": "203035056",
+    "description": "Top Criminal (Neon)",
+    "description2": "NONE",
+    "Rare": "ORANGE_PLUS",
+    "AbIconID": "203035056",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_cos_top_jumpsuit_ghosts",
+    "itemID": "203042013",
+    "description": "Top Criminal (Ghost)",
+    "description2": "NONE",
+    "Rare": "ORANGE_PLUS",
+    "AbIconID": "203042013",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_cos_top_jumpsuit25",
+    "itemID": "203049004",
+    "description": "Top Criminal (Golden)",
+    "description2": "NONE",
+    "Rare": "ORANGE_PLUS",
+    "AbIconID": "203049004",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+  {
+    "icon": "Icon_avatar_cos_headadditive_jumpsuit_mask",
+    "itemID": "211042038",
+    "description": "Top Criminal Mask (Ghost)",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "211042038",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+
+
+  //// dino bundles
+
+
+  {
+    "icon": "Icon_avatar_male_top_cos_dinosaur_green",
+    "itemID": "203000181",
+    "description": "Dino",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "203000181",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+  {
+    "icon": "Icon_avatar_cos_godzilla",
+    "itemID": "203000321",
+    "description": "Blue Dino",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "203000321",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_cos_pinkman",
+    "itemID": "203000323",
+    "description": "Pink Dino",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "203000323",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_cos_render",
+    "itemID": "203000324",
+    "description": "Rainbow Dino",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "203000324",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_cos_indianewyear",
+    "itemID": "203000596",
+    "description": "Diwali Dino",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "203000596",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_cos_icebonedinosaur",
+    "itemID": "203000681",
+    "description": "Bonefreeze Dino",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "203000681",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+  {
+    "icon": "Icon_avatar_cos_jeandino",
+    "itemID": "203000700",
+    "description": "Denim Dino",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "203000700",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+  {
+    "icon": "Icon_avatar_cos_angelical",
+    "itemID": "203000742",
+    "description": "Angel Dino",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "203000742",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+  {
+    "icon": "Icon_avatar_cos_top_foolsdinosauria",
+    "itemID": "203033050",
+    "description": "2D_Dino_draft",
+    "description2": "NONE",
+    "Rare": "ORANGE_PLUS",
+    "AbIconID": "203033050",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+
+
+  {
+    "icon": "Icon_avatar_cos_bottom_dinosaurs",
+    "itemID": "204034044",
+    "description": "Dinosaur Illusion (Bottom)",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "204034044",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+  {
+    "icon": "Icon_avatar_cos_shoe_dinosaurs",
+    "itemID": "205034050",
+    "description": "Dinosaur Illusion (Shoes)",
+    "description2": "NONE",
+    "Rare": "PURPLE",
+    "AbIconID": "205034050",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  },
+
+
+
+  {
+    "icon": "Icon_avatar_male_shoe_cos_rollerskating",
+    "itemID": "205000225",
+    "description": "Street Boy (Shoes)",
+    "description2": "NONE",
+    "Rare": "PURPLE_PLUS",
+    "AbIconID": "205000225",
+    "isUnique": "true",
+    "IconInAB": "ICON_IN_CDN",
+    "itemType": "CLOTHES",
+    "collectionType": "NONE",
+    "tag": ""
+  }
+
+
+]
